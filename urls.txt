@@ -1,0 +1,1 @@
+course://web.backend?name="Марія Пинчук"&group="ФЕІ-26с"&subgroup="Підгрупа 1"#mariapynchuk

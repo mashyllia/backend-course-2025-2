@@ -1,2 +1,2 @@
-course://web.backend?name="Марія Пинчук"&group="ФЕІ-26с"&subgroup="Підгрупа 1"#mariapynchuk
-https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?valcode=USD&date=20220707&date=20220719&json
+course://web.backend?name=%22Марія%20Пинчук%22&group=%22ФЕІ-26с%22&subgroup=%22Підгрупа%201%22#mariapynchuk
+https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?valcode=USD&start=20220707&end=20220719&json

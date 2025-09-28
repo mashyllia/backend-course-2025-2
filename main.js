@@ -10,9 +10,10 @@ const url = new URL("https://bank.gov.ua/NBUStatService/v1/statdirectory/exchang
 
 // Параметри
 url.searchParams.append("valcode", currency);
-url.searchParams.append("date", date_from);
-url.searchParams.append("date", date_to);
-url.searchParams.append("json", "");
+url.searchParams.append("start", date_from);
+url.searchParams.append("end", date_to);
+// додаємо json так, щоб було без "="
+let finalUrl = url.toString() + "&json";
 
 // Вивід
-console.log(url.toString());
+console.log(finalUrl);
